@@ -1,3 +1,9 @@
+import Migrator from '@/components/migrator';
+
 export default function Home() {
-  return <></>;
+  return (
+    <main>
+      <Migrator />
+    </main>
+  );
 }

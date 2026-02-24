@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "video1",
+      "description": "A computer screen showing code for a Next.js application.",
+      "imageUrl": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2RlJTIwc2NyZWVufGVufDB8fHx8MTc3MTk1OTAyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code screen"
+    },
+    {
+      "id": "video2",
+      "description": "A vibrant and abstract representation of CSS code and design elements.",
+      "imageUrl": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGRlc2lnbnxlbnwwfHx8fDE3NzE5MjUyNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract design"
+    },
+    {
+      "id": "video3",
+      "description": "A futuristic image with circuit board patterns and glowing lights representing AI.",
+      "imageUrl": "https://images.unsplash.com/photo-1716637644831-e046c73be197?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcnRpZmljaWFsJTIwaW50ZWxsaWdlbmNlfGVufDB8fHx8MTc3MTkyMzAzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "artificial intelligence"
+    },
+    {
+      "id": "video4",
+      "description": "A perfectly cooked steak on a cutting board, sliced to show the medium-rare center.",
+      "imageUrl": "https://images.unsplash.com/photo-1695683947938-284625175e41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb29rZWQlMjBzdGVha3xlbnwwfHx8fDE3NzE5NTkwMjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cooked steak"
+    },
+    {
+      "id": "video5",
+      "description": "A close-up shot of a custom mechanical keyboard with colorful keycaps.",
+      "imageUrl": "https://images.unsplash.com/photo-1625130694338-4110ba634e59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtZWNoYW5pY2FsJTIwa2V5Ym9hcmR8ZW58MHx8fHwxNzcxODYwOTMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mechanical keyboard"
+    },
+    {
+      "id": "video6",
+      "description": "A 3D printer in action, creating a small plastic model.",
+      "imageUrl": "https://images.unsplash.com/photo-1615286922420-c6b348ffbd62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHwzZCUyMHByaW50ZXJ8ZW58MHx8fHwxNzcxOTM4NjQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "3d printer"
+    },
+    {
+      "id": "video7",
+      "description": "Logos of React, Vue, and Svelte on a competitive background.",
+      "imageUrl": "https://picsum.photos/seed/video7/480/270",
+      "imageHint": "javascript logos"
+    },
+    {
+      "id": "video8",
+      "description": "A stunning artist's impression of a black hole in deep space.",
+      "imageUrl": "https://images.unsplash.com/photo-1496989981497-27d69cdad83e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxibGFjayUyMGhvbGV8ZW58MHx8fHwxNzcxOTU5MDIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black hole"
+    },
+    {
+      "id": "video9",
+      "description": "Green and roasted coffee beans side by side.",
+      "imageUrl": "https://images.unsplash.com/photo-1675306408031-a9aad9f23308?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBiZWFuc3xlbnwwfHx8fDE3NzE5MjcyODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee beans"
+    },
+    {
+      "id": "video10",
+      "description": "A rocket launching into the sky with a dramatic plume of smoke.",
+      "imageUrl": "https://images.unsplash.com/photo-1457364887197-9150188c107b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyb2NrZXQlMjBsYXVuY2h8ZW58MHx8fHwxNzcxOTU5MDIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rocket launch"
+    },
+    {
+      "id": "video11",
+      "description": "A vintage film camera on a movie set.",
+      "imageUrl": "https://images.unsplash.com/photo-1497008323932-4f726e0f13f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmaWxtJTIwY2FtZXJhfGVufDB8fHx8MTc3MTk0MjA5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "film camera"
+    },
+    {
+      "id": "video12",
+      "description": "A screenshot of a lush, green landscape from a video game.",
+      "imageUrl": "https://images.unsplash.com/photo-1559211339-cee49a4286d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnYW1lJTIwbGFuZHNjYXBlfGVufDB8fHx8MTc3MTk0MjcwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "game landscape"
+    }
+  ]
 }
